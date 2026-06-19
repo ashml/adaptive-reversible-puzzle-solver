@@ -1,0 +1,14 @@
+﻿__pycache__/
+*.py[cod]
+*.pkl
+*.npz
+*.ckpt
+*.zip
+*.log
+
+input_states.jsonl
+output_actions.csv
+score.json
+verdict.txt
+*_report.json
+*_summary.json
